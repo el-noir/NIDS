@@ -1,0 +1,2 @@
+# Exclude the committed virtualenv from GitHub language stats
+myenv/** linguist-vendored
